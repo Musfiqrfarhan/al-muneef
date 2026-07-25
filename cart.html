@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Cart | Al Muneef</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#f8faf8;
+color:#333;
+}
+
+.header{
+text-align:center;
+padding:25px;
+background:white;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#087f5b;
+}
+
+.cart-box{
+background:white;
+margin:20px;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 15px #ddd;
+}
+
+.product{
+padding:15px 0;
+border-bottom:1px solid #ddd;
+}
+
+.price{
+color:#087f5b;
+font-weight:bold;
+}
+
+button{
+background:#087f5b;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:25px;
+font-size:16px;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="header">
+
+<div class="logo">
+AL MUNEEF
+</div>
+
+<p>Shopping Cart</p>
+
+</div>
+
+
+
+<div class="cart-box">
+
+<h2>
+🛒 Your Cart
+</h2>
+
+
+<div id="cartItem">
+
+</div>
+
+
+<h2 id="total">
+
+</h2>
+
+
+<a href="checkout.html">
+
+<button>
+Proceed To Checkout
+</button>
+
+</a>
+
+
+</div>
+
+
+
+<script>
+
+let product = localStorage.getItem("product");
+let price = localStorage.getItem("price");
+
+
+if(product){
+
+document.getElementById("cartItem").innerHTML =
+
+"<div class='product'>" +
+"<h3>"+product+"</h3>" +
+"<p class='price'>Price: ৳"+price+"</p>" +
+"</div>";
+
+
+document.getElementById("total").innerHTML =
+"Total: ৳"+price;
+
+
+}
+
+else{
+
+document.getElement

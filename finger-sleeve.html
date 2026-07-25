@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Gaming Finger Sleeve | Al Muneef</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<style>
+
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#f8faf8;
+color:#333;
+}
+
+
+.header{
+background:white;
+padding:20px;
+text-align:center;
+}
+
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#087f5b;
+}
+
+
+.product-box{
+
+background:white;
+margin:20px;
+padding:25px;
+border-radius:20px;
+box-shadow:0 5px 20px #ddd;
+text-align:center;
+
+}
+
+
+.image{
+
+height:250px;
+background:#eee;
+border-radius:15px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:90px;
+
+}
+
+
+h1{
+color:#087f5b;
+}
+
+
+.price{
+
+font-size:25px;
+font-weight:bold;
+color:#087f5b;
+
+}
+
+
+button{
+
+background:#087f5b;
+color:white;
+border:none;
+padding:15px 35px;
+border-radius:30px;
+font-size:18px;
+
+}
+
+
+.info{
+
+text-align:left;
+margin-top:20px;
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="header">
+
+<div class="logo">
+AL MUNEEF
+</div>
+
+<p>Gaming Accessories</p>
+
+</div>
+
+
+
+<div class="product-box">
+
+
+<div class="image">
+🎮
+</div>
+
+
+<h1>
+Gaming Finger Sleeve
+</h1>
+
+
+<p class="price">
+৳150
+</p>
+
+
+<div class="info">
+
+<h3>
+Product Details
+</h3>
+
+<p>
+✓ Sweat Proof Design
+</p>
+
+<p>
+✓ Smooth Gaming Control
+</p>
+
+<p>
+✓ Comfortable Finger Touch
+</p>
+
+<p>
+✓ Perfect For Mobile Gaming
+</p>
+
+</div>
+
+
+<br>
+
+
+<button onclick="addToCart()">
+Add To Cart
+</button>
+
+
+<script>
+
+function addToCart(){
+
+localStorage.setItem("product","Gaming Finger Sleeve");
+localStorage.setItem("price","150");
+
+alert("Gaming Finger Sleeve added to cart!");
+
+window.location.href="cart.html";
+
+}
+
+</script>
+
+
+</div>
+
+
+</body>
+
+</html>
