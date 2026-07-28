@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bn">
 
 <head>
 
@@ -8,63 +8,113 @@
 
 <title>Kalima Cap | Al Muneef</title>
 
+<link rel="stylesheet" href="style.css">
+
 <style>
 
-body{
-margin:0;
-font-family:Arial,sans-serif;
-background:#f8faf8;
-}
+.product-page{
 
-.container{
-max-width:500px;
-margin:auto;
-background:white;
-padding:20px;
-border-radius:15px;
-}
+padding:40px 20px;
 
-.logo{
-text-align:center;
-font-size:28px;
-font-weight:bold;
-color:#087f5b;
-}
-
-.product-img{
-height:300px;
-background:#eee;
-border-radius:15px;
 display:flex;
-align-items:center;
+
 justify-content:center;
-font-size:80px;
-margin-top:20px;
+
+gap:40px;
+
 }
 
-h1{
-color:#087f5b;
+
+.product-image{
+
+max-width:400px;
+
 }
 
-.price{
-font-size:25px;
-font-weight:bold;
-color:#087f5b;
-}
 
-.description{
-line-height:1.7;
-}
+.product-image img{
 
-button{
 width:100%;
-padding:15px;
-margin-top:20px;
+
+border-radius:20px;
+
+}
+
+
+
+.product-info{
+
+max-width:450px;
+
+}
+
+
+.product-info h1{
+
+color:#087f5b;
+
+font-size:35px;
+
+}
+
+
+
+.option{
+
+margin:20px 0;
+
+}
+
+
+.option button{
+
+border:1px solid #087f5b;
+
+background:white;
+
+padding:10px 18px;
+
+margin:5px;
+
+border-radius:20px;
+
+cursor:pointer;
+
+}
+
+
+.option button:hover{
+
 background:#087f5b;
+
 color:white;
-border:none;
-border-radius:10px;
-font-size:18px;
+
+}
+
+
+
+.quantity input{
+
+width:80px;
+
+padding:10px;
+
+border-radius:8px;
+
+border:1px solid #ddd;
+
+}
+
+
+
+@media(max-width:800px){
+
+.product-page{
+
+flex-direction:column;
+
+}
+
 }
 
 </style>
@@ -72,55 +122,212 @@ font-size:18px;
 </head>
 
 
+
 <body>
 
 
-<div class="container">
+<header>
 
 <div class="logo">
 AL MUNEEF
 </div>
 
 
-<div class="product-img">
-🧢
-</div>
+<nav>
+
+<a href="index.html">Home</a>
+<a href="shop.html">Shop</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+
+</nav>
 
 
-<h1>Kalima Cap</h1>
+</header>
 
 
-<p class="price">
-৳250
-</p>
 
 
-<div class="description">
 
-<p>
-Premium quality Islamic Kalima Cap.
-</p>
+<section class="product-page">
 
-<p>
-✓ Comfortable fabric<br>
-✓ Stylish design<br>
-✓ Perfect for daily use<br>
-✓ Premium finishing
-</p>
+
+
+<div class="product-image">
+
+<img src="images/kalima-cap.jpg" alt="Kalima Cap">
 
 </div>
 
 
-<a href="checkout.html">
+
+
+
+<div class="product-info">
+
+
+<h1>
+Kalima Cap
+</h1>
+
+
+<h3>
+Premium Islamic Dawah Cap
+</h3>
+
+
+<p>
+সুন্দর ডিজাইন ও মানসম্মত ফিনিশিং।
+দৈনন্দিন ব্যবহার, জুমা ও মাহফিলের জন্য উপযুক্ত।
+</p>
+
+
+
+
+
+<h2>
+৳ Price
+</h2>
+
+
+
+
+
+<div class="option">
+
+<h3>
+Design
+</h3>
+
 
 <button>
-Order Now
+Rubber Print
 </button>
+
+
+<button>
+Embroidery
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="option">
+
+<h3>
+Color
+</h3>
+
+
+<button>
+সাদা
+</button>
+
+
+<button>
+কালো
+</button>
+
+
+<button>
+সাদা + টিয়া
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="quantity">
+
+<h3>
+Quantity
+</h3>
+
+
+<input type="number" value="1" min="1">
+
+
+</div>
+
+
+
+
+
+
+<a class="order-btn" href="checkout.html">
+
+Order Now
 
 </a>
 
 
+
+
+
 </div>
+
+
+</section>
+
+
+
+
+
+
+<section class="trust">
+
+<h2>
+Product Information
+</h2>
+
+
+<p>
+✓ Premium Quality Fabric
+</p>
+
+
+<p>
+✓ Comfortable Fitting
+</p>
+
+
+<p>
+✓ Delivery Available Across Bangladesh
+</p>
+
+
+</section>
+
+
+
+
+
+
+<footer>
+
+<h2>
+AL MUNEEF BD
+</h2>
+
+
+<p>
+Where Fashion Meets Dawah
+</p>
+
+
+</footer>
+
 
 
 </body>

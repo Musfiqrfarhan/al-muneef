@@ -1,161 +1,106 @@
 <!DOCTYPE html>
-<html>
+<html lang="bn">
 
 <head>
 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Al Muneef | Premium Islamic Fashion</title>
 
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
 
 
 <style>
 
-body{
-margin:0;
-font-family:Arial,sans-serif;
-background:#ffffff;
-color:#333;
-}
+.slider{
 
-
-header{
-
-display:flex;
-justify-content:space-between;
-align-items:center;
-padding:20px;
-background:white;
+    position:relative;
+    overflow:hidden;
+    height:500px;
 
 }
 
 
-.logo{
+.slide{
 
-font-size:28px;
-font-weight:bold;
-color:#087f5b;
+    display:none;
+    height:100%;
 
-}
+    align-items:center;
+    justify-content:center;
+    text-align:center;
 
+    padding:40px;
 
-.menu a{
+    background:
+    linear-gradient(
+    rgba(0,0,0,.45),
+    rgba(0,0,0,.45)
+    ),
+    url("images/banner.jpg");
 
-text-decoration:none;
-color:#333;
-margin:5px;
-font-size:14px;
+    background-size:cover;
+    background-position:center;
 
-}
-
-
-
-/* Hero */
-
-.hero{
-
-background:linear-gradient(135deg,#f2faf6,#ffffff);
-text-align:center;
-padding:80px 20px;
+    color:white;
 
 }
 
 
-.hero h1{
+.slide.active{
 
-font-size:45px;
-color:#087f5b;
-
-}
-
-
-.hero h2{
-
-font-size:25px;
+    display:flex;
 
 }
 
 
-.hero p{
+.slide h1{
 
-font-size:18px;
+    font-size:55px;
+    letter-spacing:5px;
 
 }
 
 
-.btn{
+.slide h2{
 
-display:inline-block;
-background:#087f5b;
-color:white;
-padding:15px 35px;
-border-radius:30px;
-text-decoration:none;
+    font-size:30px;
+    margin:20px 0;
 
 }
 
 
 
-/* Section */
+.dots{
 
-
-.section{
-
-padding:40px 15px;
-text-align:center;
+    text-align:center;
+    margin-top:-40px;
+    position:relative;
 
 }
 
 
-.cards{
+.dot{
 
-display:flex;
-flex-wrap:wrap;
-justify-content:center;
+    display:inline-block;
 
-}
+    width:12px;
+    height:12px;
 
+    background:white;
 
-.card{
+    border-radius:50%;
 
-width:150px;
-margin:10px;
-padding:25px 10px;
-background:white;
-border-radius:15px;
-box-shadow:0 5px 20px #ddd;
+    margin:5px;
 
 }
 
-
-
-/* Trust */
-
-.trust{
-
-background:#f2faf6;
-padding:30px;
-text-align:center;
-
-}
-
-
-/* Footer */
-
-
-footer{
-
-background:#087f5b;
-color:white;
-padding:30px;
-text-align:center;
-
-}
 
 
 </style>
 
 </head>
-
 
 
 <body>
@@ -169,18 +114,14 @@ AL MUNEEF
 </div>
 
 
-<div class="menu">
+<nav>
 
 <a href="index.html">Home</a>
-
 <a href="shop.html">Shop</a>
-
 <a href="about.html">About</a>
-
 <a href="contact.html">Contact</a>
 
-
-</div>
+</nav>
 
 
 </header>
@@ -189,18 +130,24 @@ AL MUNEEF
 
 
 
-<section class="hero">
 
+<!-- Slider -->
+
+
+<section class="slider">
+
+
+<div class="slide active">
+
+<div>
 
 <h1>
 AL MUNEEF
 </h1>
 
-
 <h2>
-Premium Islamic Fashion & Lifestyle
+Premium Islamic Fashion
 </h2>
-
 
 <p>
 Style • Quality • Comfort
@@ -212,7 +159,73 @@ Shop Now
 </a>
 
 
+</div>
+
+</div>
+
+
+
+
+
+<div class="slide">
+
+
+<div>
+
+<h1>
+Islamic Cap Collection
+</h1>
+
+<h2>
+Premium Quality Caps
+</h2>
+
+
+<a class="btn" href="shop.html">
+Explore Collection
+</a>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="slide">
+
+
+<div>
+
+<h1>
+Panjabi Collection
+</h1>
+
+
+<h2>
+Elegant Islamic Wear
+</h2>
+
+
+<a class="btn" href="shop.html">
+Shop Now
+</a>
+
+
+</div>
+
+
+</div>
+
+
+
 </section>
+
+
 
 
 
@@ -222,34 +235,39 @@ Shop Now
 
 
 <h2>
-🔥 Featured Categories
+Shop Categories
 </h2>
+
 
 
 <div class="cards">
 
 
 <div class="card">
-🧢<br>
-Islamic Caps
+🧢
+<br>
+Cap
 </div>
 
 
 <div class="card">
-👕<br>
-T-Shirts
-</div>
-
-
-<div class="card">
-🕌<br>
+🕌
+<br>
 Panjabi
 </div>
 
 
 <div class="card">
-🎮<br>
-Gaming Accessories
+👖
+<br>
+Pajama
+</div>
+
+
+<div class="card">
+👕
+<br>
+T-Shirt
 </div>
 
 
@@ -257,6 +275,8 @@ Gaming Accessories
 
 
 </section>
+
+
 
 
 
@@ -266,39 +286,61 @@ Gaming Accessories
 
 
 <h2>
-⭐ Best Selling
+Featured Collection
 </h2>
+
 
 
 <div class="cards">
 
 
+
 <div class="card">
 
-🧢
+<img src="images/kalima-cap.jpg">
 
-<br>
-
+<h3>
 Kalima Cap
+</h3>
+
+
+<a class="btn" href="kalima-cap.html">
+View Product
+</a>
+
 
 </div>
+
+
+
 
 
 <div class="card">
 
-🎮
+<img src="images/alhamdulillah-cap.jpg">
 
-<br>
+<h3>
+Alhamdulillah Cap
+</h3>
 
-Gaming Finger Sleeve
+
+<a class="btn" href="product.html">
+View Product
+</a>
+
 
 </div>
+
+
 
 
 </div>
 
 
 </section>
+
+
+
 
 
 
@@ -306,13 +348,14 @@ Gaming Finger Sleeve
 
 <section class="trust">
 
+
 <h2>
 Why Choose Al Muneef?
 </h2>
 
 
 <p>
-✓ Premium Quality
+✓ Premium Quality Products
 </p>
 
 
@@ -322,7 +365,12 @@ Why Choose Al Muneef?
 
 
 <p>
-✓ Trusted Service
+✓ Trusted Customer Support
+</p>
+
+
+<p>
+✓ Islamic Lifestyle Collection
 </p>
 
 
@@ -332,15 +380,80 @@ Why Choose Al Muneef?
 
 
 
+
+
+<section class="trust">
+
+
+<h2>
+Need Support?
+</h2>
+
+
+<p>
+Any query? Contact our support team.
+</p>
+
+
+<a class="order-btn" href="https://wa.me/8801885327710">
+WhatsApp Support
+</a>
+
+
+</section>
+
+
+
+
+
+
+
 <footer>
 
+
+<h2>
 AL MUNEEF BD
+</h2>
 
-<br><br>
 
+<p>
 Where Fashion Meets Dawah
+</p>
+
 
 </footer>
+
+
+
+
+
+
+<script>
+
+let slides=document.querySelectorAll(".slide");
+
+let index=0;
+
+
+setInterval(()=>{
+
+slides[index].classList.remove("active");
+
+index++;
+
+if(index>=slides.length){
+
+index=0;
+
+}
+
+slides[index].classList.add("active");
+
+
+},4000);
+
+
+</script>
 
 
 

@@ -1,210 +1,276 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bn">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Checkout | Al Muneef</title>
 
-<style>
-
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Arial,sans-serif;
-}
-
-body{
-background:#f5f5f5;
-padding:20px;
-}
-
-.container{
-max-width:500px;
-margin:auto;
-background:#fff;
-padding:20px;
-border-radius:15px;
-box-shadow:0 5px 15px rgba(0,0,0,.15);
-}
-
-h1{
-text-align:center;
-color:#0b7d3b;
-margin-bottom:20px;
-}
-
-label{
-display:block;
-margin-top:12px;
-font-weight:bold;
-}
-
-input,
-textarea,
-select{
-width:100%;
-padding:12px;
-margin-top:5px;
-border:1px solid #ccc;
-border-radius:8px;
-font-size:16px;
-}
-
-textarea{
-height:90px;
-resize:none;
-}
-
-.total-box{
-margin-top:20px;
-padding:15px;
-background:#f8f8f8;
-border-radius:10px;
-}
-
-.total-box p{
-margin:8px 0;
-font-size:17px;
-}
-
-button{
-width:100%;
-padding:15px;
-margin-top:20px;
-background:#0b7d3b;
-color:#fff;
-border:none;
-border-radius:10px;
-font-size:18px;
-cursor:pointer;
-}
-
-button:hover{
-background:#08652f;
-}
-
-</style>
+<link rel="stylesheet" href="style.css">
 
 </head>
 
+
 <body>
 
-<div class="container">
 
-<h1>Checkout</h1>
+<header>
 
-<label>আপনার নাম</label>
-<input type="text" id="name">
+<div class="logo">
+AL MUNEEF
+</div>
 
-<label>মোবাইল নাম্বার</label>
-<input type="tel" id="mobile">
 
-<label>সম্পূর্ণ ঠিকানা</label>
-<textarea id="address"></textarea>
+<nav>
 
-<label>থানা</label>
-<input type="text" id="thana">
+<a href="index.html">Home</a>
+<a href="shop.html">Shop</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
 
-<label>জেলা</label>
-<input type="text" id="district">
+</nav>
 
-<label>ডেলিভারি এলাকা</label>
+</header>
 
-<select id="delivery">
-<option value="70">ঢাকা সিটির ভিতরে - ৳70</option>
-<option value="120">ঢাকার বাইরে - ৳120</option>
+
+
+
+
+<section class="checkout-box">
+
+
+<h1 style="color:#087f5b; text-align:center;">
+Complete Your Order
+</h1>
+
+
+
+<form action="success.html">
+
+
+
+<label>
+আপনার নাম
+</label>
+
+<input type="text" placeholder="আপনার নাম লিখুন" required>
+
+
+
+
+<label>
+মোবাইল নাম্বার
+</label>
+
+<input type="tel" placeholder="01XXXXXXXXX" required>
+
+
+
+
+
+<label>
+জেলা
+</label>
+
+<input type="text" placeholder="আপনার জেলা" required>
+
+
+
+
+
+<label>
+থানা
+</label>
+
+<input type="text" placeholder="আপনার থানা" required>
+
+
+
+
+
+<label>
+সম্পূর্ণ ঠিকানা
+</label>
+
+<textarea rows="4" placeholder="আপনার সম্পূর্ণ ঠিকানা লিখুন" required></textarea>
+
+
+
+
+
+<label>
+Product
+</label>
+
+
+<select>
+
+<option>
+Kalima Cap
+</option>
+
+<option>
+Alhamdulillah Cap
+</option>
+
 </select>
 
-<div class="total-box">
 
-<p>Product Price: <span id="productPrice">৳250</span></p>
 
-<p>Courier Charge: <span id="courierCharge">৳70</span></p>
 
-<p><strong>Total: <span id="totalPrice">৳320</span></strong></p>
 
-</div>
 
-<button onclick="orderNow()">
-Confirm Order
+<label>
+Color
+</label>
+
+
+<select>
+
+<option>
+সাদা
+</option>
+
+<option>
+কালো
+</option>
+
+<option>
+সাদা + টিয়া
+</option>
+
+<option>
+কালো + খাকি
+</option>
+
+
+</select>
+
+
+
+
+
+
+
+<label>
+Quantity
+</label>
+
+
+<input type="number" value="1" min="1">
+
+
+
+
+
+
+
+<label>
+Delivery Charge
+</label>
+
+
+<select>
+
+<option>
+ঢাকার ভিতরে - 70 টাকা
+</option>
+
+<option>
+ঢাকার বাইরে - 120 টাকা
+</option>
+
+
+</select>
+
+
+
+
+
+
+
+<label>
+অতিরিক্ত তথ্য (Optional)
+</label>
+
+
+<textarea rows="3" placeholder="প্রোডাক্ট সম্পর্কে কোনো কথা বা নির্দেশনা থাকলে লিখুন"></textarea>
+
+
+
+
+
+
+
+<button class="order-btn" type="submit">
+
+Place Order
+
 </button>
 
-</div>
-<script>
-
-const productPrice = 250;
-
-const delivery = document.getElementById("delivery");
-
-delivery.addEventListener("change", updateTotal);
-
-function updateTotal(){
-
-const courier = Number(delivery.value);
-
-document.getElementById("courierCharge").innerHTML =
-"৳" + courier;
-
-document.getElementById("totalPrice").innerHTML =
-"৳" + (productPrice + courier);
-
-}
-
-updateTotal();
 
 
-async function orderNow(){
-
-const name = document.getElementById("name").value.trim();
-const mobile = document.getElementById("mobile").value.trim();
-const address = document.getElementById("address").value.trim();
-const thana = document.getElementById("thana").value.trim();
-const district = document.getElementById("district").value.trim();
-
-if(!name || !mobile || !address || !thana || !district){
-
-alert("সব তথ্য পূরণ করুন");
-return;
-
-}
+</form>
 
 
-fetch("https://script.google.com/macros/s/AKfycbxpQmYASxuRPlJ1wVZpe5ZuPq2Qc_MtC0Y9Tx5j5KpnoTHmTZYBX-BA-4B2rTZ9CgKI/exec",{
 
-method:"POST",
+</section>
 
-body:JSON.stringify({
 
-name:name,
-mobile:mobile,
-address:address,
-thana:thana,
-district:district,
-product:"Al Muneef Product",
-courier:document.getElementById("delivery").value,
-total:document.getElementById("totalPrice").innerText
 
-})
 
-})
 
-.then(()=>{
 
-alert("অর্ডার সফল হয়েছে!");
 
-window.location.href="success.html";
+<section class="trust">
 
-})
 
-.catch(error=>{
+<h2>
+Al Muneef Support
+</h2>
 
-alert("Order Error");
 
-console.log(error);
+<p>
+✓ Premium Quality Products
+</p>
 
-});
 
-}
+<p>
+✓ Delivery Across Bangladesh
+</p>
 
-</script>
+
+<p>
+✓ Trusted Service
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+<footer>
+
+<h2>
+AL MUNEEF BD
+</h2>
+
+
+<p>
+Where Fashion Meets Dawah
+</p>
+
+
+</footer>
+
+
+
+</body>
+
+</html>
